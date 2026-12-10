@@ -1,0 +1,122 @@
+Creators Ofertas — Pacote de Landing Page
+Título: Consultoria SHAPE&#039;DEUSA - Shape&#039;Deusa
+Origem: https://shapeesteticon.com.br/shapedeusa/
+URL Final: https://shapeesteticon.com.br/shapedeusa/
+Tecnologias: WordPress, Elementor, Eduzz, Google Tag Manager
+
+Recursos incluídos localmente no ZIP (106):
+- assets/css/001-page-12141-used.css (114 KB) <- https://shapeesteticon.com.br/wp-content/cache/perfmatters/shapeesteticon.com.br/css/page-12141.used.css?ver=1773474961
+- assets/css/002-e06nk.css (228 KB) <- https://shapeesteticon.com.br/wp-content/cache/wpfc-minified/lbdqkhrk/e06nk.css
+- assets/css/003-post-5.css (2 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/css/post-5.css?ver=1796770827
+- assets/css/004-post-12141.css (48 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/css/post-12141.css?ver=1796770828
+- assets/images/005-01-logo-sd.webp (68 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD.webp
+- assets/images/006-01-logo-sd-300x100.webp (7 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD-300x100.webp
+- assets/images/007-01-logo-sd-1024x341.webp (37 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD-1024x341.webp
+- assets/images/008-01-logo-sd-768x256.webp (24 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD-768x256.webp
+- assets/images/009-capa-shapedeusa.webp (53 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/Capa-ShapeDeusa.webp
+- assets/images/010-capa-shapedeusa-300x167.webp (10 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/Capa-ShapeDeusa-300x167.webp
+- assets/images/011-cartoes.png (4 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes.png
+- assets/images/012-cartoes-300x21.png (1 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes-300x21.png
+- assets/images/013-pilares-hipertrofia-819x1024.webp (75 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-819x1024.webp
+- assets/images/014-pilares-hipertrofia-240x300.webp (13 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-240x300.webp
+- assets/images/015-pilares-hipertrofia-768x960.webp (68 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-768x960.webp
+- assets/images/016-pilares-hipertrofia-1229x1536.webp (131 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-1229x1536.webp
+- assets/images/017-pilares-hipertrofia.webp (128 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia.webp
+- assets/images/018-dp2.webp (121 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP2.webp
+- assets/images/019-dp11.webp (84 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP11.webp
+- assets/images/020-dp7.webp (84 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP7.webp
+- assets/images/021-dp1.webp (115 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP1.webp
+- assets/images/022-dp4.webp (96 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP4.webp
+- assets/images/023-dp12.webp (106 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP12.webp
+- assets/images/024-dp9.webp (102 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP9.webp
+- assets/images/025-dp10.webp (99 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP10.webp
+- assets/images/026-dp8.webp (117 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP8.webp
+- assets/images/027-dp6.webp (109 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP6.webp
+- assets/images/028-dp5.webp (107 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP5.webp
+- assets/images/029-dp3.webp (76 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP3.webp
+- assets/images/030-dp13.webp (89 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP13.webp
+- assets/images/031-dp15.webp (105 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP15.webp
+- assets/images/032-banner-se12.webp (162 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/07/Banner-SE12.webp
+- assets/images/033-banner-se12-300x167.webp (8 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/07/Banner-SE12-300x167.webp
+- assets/images/034-app-on5.webp (158 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/06/APP-ON5.webp
+- assets/images/035-app-on5-300x300.webp (15 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/06/APP-ON5-300x300.webp
+- assets/images/036-app-on5-150x150.webp (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/06/APP-ON5-150x150.webp
+- assets/images/037-suporte-se2.webp (53 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/06/Suporte-SE2.webp
+- assets/images/038-suporte-se2-300x300.webp (16 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/06/Suporte-SE2-300x300.webp
+- assets/images/039-suporte-se2-150x150.webp (7 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/06/Suporte-SE2-150x150.webp
+- assets/images/040-eb3-192x300.png (46 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/04/EB3-192x300.png
+- assets/images/041-eb1-192x300.png (53 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/04/EB1-192x300.png
+- assets/images/042-b7-192x300.png (56 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/01/B7-192x300.png
+- assets/images/043-eb2-192x300.png (29 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/04/EB2-192x300.png
+- assets/images/044-b8-192x300.png (30 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/01/B8-192x300.png
+- assets/images/045-mensal-2.webp (67 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/01/Mensal-2.webp
+- assets/images/046-mensal-2-240x300.webp (12 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/01/Mensal-2-240x300.webp
+- assets/images/047-trimestral-2.webp (86 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/01/Trimestral-2.webp
+- assets/images/048-trimestral-2-240x300.webp (15 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/01/Trimestral-2-240x300.webp
+- assets/images/049-p3-819x1024.webp (66 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-819x1024.webp
+- assets/images/050-p3-240x300.webp (14 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-240x300.webp
+- assets/images/051-p3-768x960.webp (61 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-768x960.webp
+- assets/images/052-p3-1229x1536.webp (100 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-1229x1536.webp
+- assets/images/053-p3.webp (187 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3.webp
+- assets/images/054-cartoes-1.png (4 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes-1.png
+- assets/images/055-cartoes-1-300x21.png (1 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes-1-300x21.png
+- assets/images/056-garantia-7-dias.png (65 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2023/07/garantia-7-dias.png
+- assets/images/057-garantia-7-dias-300x260.png (20 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2023/07/garantia-7-dias-300x260.png
+- assets/images/058-henri-alves-7.webp (69 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/Henri-Alves-7.webp
+- assets/images/059-henri-alves-7-300x300.webp (13 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/Henri-Alves-7-300x300.webp
+- assets/images/060-henri-alves-7-150x150.webp (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/2026/09/Henri-Alves-7-150x150.webp
+- assets/images/061-play-button.svg (1 KB) <- https://shapeesteticon.com.br/wp-content/plugins/presto-player/img/play-button.svg
+- assets/fonts/062-eicons.eot (238 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.47.0
+- assets/fonts/063-eicons.woff2 (106 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.47.0
+- assets/images/064-eicons.svg (367 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.47.0
+- assets/fonts/065-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2 (27 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2
+- assets/fonts/066-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2 (20 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2
+- assets/fonts/067-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2 (12 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2
+- assets/fonts/068-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2 (20 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2
+- assets/fonts/069-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2 (10 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2
+- assets/fonts/070-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2 (90 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2
+- assets/fonts/071-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2 (51 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2
+- assets/fonts/072-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2 (25 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2
+- assets/fonts/073-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2 (18 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2
+- assets/fonts/074-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2 (11 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2
+- assets/fonts/075-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2 (19 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2
+- assets/fonts/076-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2 (10 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2
+- assets/fonts/077-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2 (83 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2
+- assets/fonts/078-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2 (47 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2
+- assets/fonts/079-lato-s6u-w4bmutphjxsipx-mpclq7a.woff2 (4 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u-w4bmutphjxsipx-mpclq7a.woff2
+- assets/fonts/080-lato-s6u-w4bmutphjxsipx-opci.woff2 (17 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u-w4bmutphjxsipx-opci.woff2
+- assets/fonts/081-lato-s6u_w4bmutphjxsi9w2_fqft1dw.woff2 (4 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi9w2_fqft1dw.woff2
+- assets/fonts/082-lato-s6u_w4bmutphjxsi9w2_gwft.woff2 (17 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi9w2_gwft.woff2
+- assets/fonts/083-lato-s6u8w4bmutphjxsaui-qjcy.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphjxsaui-qjcy.woff2
+- assets/fonts/084-lato-s6u8w4bmutphjxsaxc-q.woff2 (24 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphjxsaxc-q.woff2
+- assets/fonts/085-lato-s6u_w4bmutphjxsi5wq_fqft1dw.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi5wq_fqft1dw.woff2
+- assets/fonts/086-lato-s6u_w4bmutphjxsi5wq_gwft.woff2 (24 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi5wq_gwft.woff2
+- assets/fonts/087-lato-s6u_w4bmutphjxsi3wi_fqft1dw.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi3wi_fqft1dw.woff2
+- assets/fonts/088-lato-s6u_w4bmutphjxsi3wi_gwft.woff2 (23 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi3wi_gwft.woff2
+- assets/fonts/089-lato-s6u8w4bmutphh30aui-qjcy.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphh30aui-qjcy.woff2
+- assets/fonts/090-lato-s6u8w4bmutphh30axc-q.woff2 (21 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphh30axc-q.woff2
+- assets/fonts/091-lato-s6u9w4bmutphh7usswapgr_p.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh7usswapgr_p.woff2
+- assets/fonts/092-lato-s6u9w4bmutphh7usswipgq.woff2 (23 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh7usswipgq.woff2
+- assets/fonts/093-lato-s6uyw4bmutphjxawxjeu.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6uyw4bmutphjxawxjeu.woff2
+- assets/fonts/094-lato-s6uyw4bmutphjx4wxg.woff2 (23 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6uyw4bmutphjx4wxg.woff2
+- assets/fonts/095-lato-s6u9w4bmutphh6uvswapgr_p.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh6uvswapgr_p.woff2
+- assets/fonts/096-lato-s6u9w4bmutphh6uvswipgq.woff2 (23 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh6uvswipgq.woff2
+- assets/fonts/097-lato-s6u9w4bmutphh50xswapgr_p.woff2 (5 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh50xswapgr_p.woff2
+- assets/fonts/098-lato-s6u9w4bmutphh50xswipgq.woff2 (22 KB) <- https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh50xswipgq.woff2
+- assets/fonts/099-fa-regular-400.eot (33 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot
+- assets/fonts/100-fa-regular-400.eot (33 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot?
+- assets/fonts/101-fa-regular-400.woff2 (13 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2
+- assets/images/102-fa-regular-400.svg (141 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg
+- assets/fonts/103-fa-solid-900.eot (198 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot
+- assets/fonts/104-fa-solid-900.eot (198 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot?
+- assets/fonts/105-fa-solid-900.woff2 (76 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2
+- assets/images/106-fa-solid-900.svg (897 KB) <- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg
+
+Recursos externos não baixados localmente (7):
+- https://www.facebook.com/tr?id=1157601018703195&
+- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.47.0
+- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.47.0
+- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff
+- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf
+- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff
+- https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf

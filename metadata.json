@@ -1,0 +1,559 @@
+{
+  "title": "Consultoria SHAPE&#039;DEUSA - Shape&#039;Deusa",
+  "originalUrl": "https://shapeesteticon.com.br/shapedeusa/",
+  "finalUrl": "https://shapeesteticon.com.br/shapedeusa/",
+  "domain": "shapeesteticon.com.br",
+  "detectedTechs": [
+    "WordPress",
+    "Elementor",
+    "Eduzz",
+    "Google Tag Manager"
+  ],
+  "checkoutUrls": [
+    "https://sun.eduzz.com/Q9N5KDZB01",
+    "https://sun.eduzz.com/G961BVZEW1",
+    "https://sun.eduzz.com/Z0B5AB2RWA"
+  ],
+  "downloadedAssets": [
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/cache/perfmatters/shapeesteticon.com.br/css/page-12141.used.css?ver=1773474961",
+      "localPath": "assets/css/001-page-12141-used.css",
+      "size": 117004
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/cache/wpfc-minified/lbdqkhrk/e06nk.css",
+      "localPath": "assets/css/002-e06nk.css",
+      "size": 233352
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/css/post-5.css?ver=1796770827",
+      "localPath": "assets/css/003-post-5.css",
+      "size": 1541
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/css/post-12141.css?ver=1796770828",
+      "localPath": "assets/css/004-post-12141.css",
+      "size": 49512
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD.webp",
+      "localPath": "assets/images/005-01-logo-sd.webp",
+      "size": 69890
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD-300x100.webp",
+      "localPath": "assets/images/006-01-logo-sd-300x100.webp",
+      "size": 6934
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD-1024x341.webp",
+      "localPath": "assets/images/007-01-logo-sd-1024x341.webp",
+      "size": 37770
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/01-logo-SD-768x256.webp",
+      "localPath": "assets/images/008-01-logo-sd-768x256.webp",
+      "size": 24318
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/Capa-ShapeDeusa.webp",
+      "localPath": "assets/images/009-capa-shapedeusa.webp",
+      "size": 53960
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/Capa-ShapeDeusa-300x167.webp",
+      "localPath": "assets/images/010-capa-shapedeusa-300x167.webp",
+      "size": 10346
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes.png",
+      "localPath": "assets/images/011-cartoes.png",
+      "size": 4175
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes-300x21.png",
+      "localPath": "assets/images/012-cartoes-300x21.png",
+      "size": 1498
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-819x1024.webp",
+      "localPath": "assets/images/013-pilares-hipertrofia-819x1024.webp",
+      "size": 76704
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-240x300.webp",
+      "localPath": "assets/images/014-pilares-hipertrofia-240x300.webp",
+      "size": 13116
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-768x960.webp",
+      "localPath": "assets/images/015-pilares-hipertrofia-768x960.webp",
+      "size": 69748
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia-1229x1536.webp",
+      "localPath": "assets/images/016-pilares-hipertrofia-1229x1536.webp",
+      "size": 134568
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/10/Pilares-Hipertrofia.webp",
+      "localPath": "assets/images/017-pilares-hipertrofia.webp",
+      "size": 131380
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP2.webp",
+      "localPath": "assets/images/018-dp2.webp",
+      "size": 124238
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP11.webp",
+      "localPath": "assets/images/019-dp11.webp",
+      "size": 86096
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP7.webp",
+      "localPath": "assets/images/020-dp7.webp",
+      "size": 86264
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP1.webp",
+      "localPath": "assets/images/021-dp1.webp",
+      "size": 117784
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP4.webp",
+      "localPath": "assets/images/022-dp4.webp",
+      "size": 98334
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP12.webp",
+      "localPath": "assets/images/023-dp12.webp",
+      "size": 108754
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP9.webp",
+      "localPath": "assets/images/024-dp9.webp",
+      "size": 104438
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP10.webp",
+      "localPath": "assets/images/025-dp10.webp",
+      "size": 101396
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP8.webp",
+      "localPath": "assets/images/026-dp8.webp",
+      "size": 119956
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP6.webp",
+      "localPath": "assets/images/027-dp6.webp",
+      "size": 111198
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP5.webp",
+      "localPath": "assets/images/028-dp5.webp",
+      "size": 109798
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP3.webp",
+      "localPath": "assets/images/029-dp3.webp",
+      "size": 77692
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP13.webp",
+      "localPath": "assets/images/030-dp13.webp",
+      "size": 90940
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/12/DP15.webp",
+      "localPath": "assets/images/031-dp15.webp",
+      "size": 107078
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/07/Banner-SE12.webp",
+      "localPath": "assets/images/032-banner-se12.webp",
+      "size": 165846
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/07/Banner-SE12-300x167.webp",
+      "localPath": "assets/images/033-banner-se12-300x167.webp",
+      "size": 8352
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/06/APP-ON5.webp",
+      "localPath": "assets/images/034-app-on5.webp",
+      "size": 161396
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/06/APP-ON5-300x300.webp",
+      "localPath": "assets/images/035-app-on5-300x300.webp",
+      "size": 15096
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/06/APP-ON5-150x150.webp",
+      "localPath": "assets/images/036-app-on5-150x150.webp",
+      "size": 5620
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/06/Suporte-SE2.webp",
+      "localPath": "assets/images/037-suporte-se2.webp",
+      "size": 54336
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/06/Suporte-SE2-300x300.webp",
+      "localPath": "assets/images/038-suporte-se2-300x300.webp",
+      "size": 16506
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/06/Suporte-SE2-150x150.webp",
+      "localPath": "assets/images/039-suporte-se2-150x150.webp",
+      "size": 7178
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/04/EB3-192x300.png",
+      "localPath": "assets/images/040-eb3-192x300.png",
+      "size": 47167
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/04/EB1-192x300.png",
+      "localPath": "assets/images/041-eb1-192x300.png",
+      "size": 54148
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/01/B7-192x300.png",
+      "localPath": "assets/images/042-b7-192x300.png",
+      "size": 57300
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/04/EB2-192x300.png",
+      "localPath": "assets/images/043-eb2-192x300.png",
+      "size": 29313
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/01/B8-192x300.png",
+      "localPath": "assets/images/044-b8-192x300.png",
+      "size": 31036
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/01/Mensal-2.webp",
+      "localPath": "assets/images/045-mensal-2.webp",
+      "size": 68300
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/01/Mensal-2-240x300.webp",
+      "localPath": "assets/images/046-mensal-2-240x300.webp",
+      "size": 12078
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/01/Trimestral-2.webp",
+      "localPath": "assets/images/047-trimestral-2.webp",
+      "size": 88350
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/01/Trimestral-2-240x300.webp",
+      "localPath": "assets/images/048-trimestral-2-240x300.webp",
+      "size": 15116
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-819x1024.webp",
+      "localPath": "assets/images/049-p3-819x1024.webp",
+      "size": 67908
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-240x300.webp",
+      "localPath": "assets/images/050-p3-240x300.webp",
+      "size": 14206
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-768x960.webp",
+      "localPath": "assets/images/051-p3-768x960.webp",
+      "size": 62740
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3-1229x1536.webp",
+      "localPath": "assets/images/052-p3-1229x1536.webp",
+      "size": 102268
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2025/11/P3.webp",
+      "localPath": "assets/images/053-p3.webp",
+      "size": 191564
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes-1.png",
+      "localPath": "assets/images/054-cartoes-1.png",
+      "size": 4175
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2022/12/cartoes-1-300x21.png",
+      "localPath": "assets/images/055-cartoes-1-300x21.png",
+      "size": 1498
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2023/07/garantia-7-dias.png",
+      "localPath": "assets/images/056-garantia-7-dias.png",
+      "size": 66490
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2023/07/garantia-7-dias-300x260.png",
+      "localPath": "assets/images/057-garantia-7-dias-300x260.png",
+      "size": 20771
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/Henri-Alves-7.webp",
+      "localPath": "assets/images/058-henri-alves-7.webp",
+      "size": 70936
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/Henri-Alves-7-300x300.webp",
+      "localPath": "assets/images/059-henri-alves-7-300x300.webp",
+      "size": 13812
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/2026/09/Henri-Alves-7-150x150.webp",
+      "localPath": "assets/images/060-henri-alves-7-150x150.webp",
+      "size": 5630
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/presto-player/img/play-button.svg",
+      "localPath": "assets/images/061-play-button.svg",
+      "size": 225
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.47.0",
+      "localPath": "assets/fonts/062-eicons.eot",
+      "size": 243204
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.47.0",
+      "localPath": "assets/fonts/063-eicons.woff2",
+      "size": 109048
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.47.0",
+      "localPath": "assets/images/064-eicons.svg",
+      "size": 375319
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2",
+      "localPath": "assets/fonts/065-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2",
+      "size": 27432
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2",
+      "localPath": "assets/fonts/066-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2",
+      "size": 19976
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2",
+      "localPath": "assets/fonts/067-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2",
+      "size": 12124
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2",
+      "localPath": "assets/fonts/068-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2",
+      "size": 20480
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2",
+      "localPath": "assets/fonts/069-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2",
+      "size": 10596
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2",
+      "localPath": "assets/fonts/070-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2",
+      "size": 91900
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2",
+      "localPath": "assets/fonts/071-inter-ucc53fwrk3iltcvneqg7ca725jhhkn.woff2",
+      "size": 51832
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2",
+      "localPath": "assets/fonts/072-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2",
+      "size": 25888
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2",
+      "localPath": "assets/fonts/073-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2",
+      "size": 18740
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2",
+      "localPath": "assets/fonts/074-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2",
+      "size": 11200
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2",
+      "localPath": "assets/fonts/075-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2",
+      "size": 19072
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2",
+      "localPath": "assets/fonts/076-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2",
+      "size": 10252
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2",
+      "localPath": "assets/fonts/077-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2",
+      "size": 85068
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2",
+      "localPath": "assets/fonts/078-inter-ucc73fwrk3iltehus_nvmrmxcp50sj.woff2",
+      "size": 48256
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u-w4bmutphjxsipx-mpclq7a.woff2",
+      "localPath": "assets/fonts/079-lato-s6u-w4bmutphjxsipx-mpclq7a.woff2",
+      "size": 4208
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u-w4bmutphjxsipx-opci.woff2",
+      "localPath": "assets/fonts/080-lato-s6u-w4bmutphjxsipx-opci.woff2",
+      "size": 17072
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi9w2_fqft1dw.woff2",
+      "localPath": "assets/fonts/081-lato-s6u_w4bmutphjxsi9w2_fqft1dw.woff2",
+      "size": 4340
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi9w2_gwft.woff2",
+      "localPath": "assets/fonts/082-lato-s6u_w4bmutphjxsi9w2_gwft.woff2",
+      "size": 17728
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphjxsaui-qjcy.woff2",
+      "localPath": "assets/fonts/083-lato-s6u8w4bmutphjxsaui-qjcy.woff2",
+      "size": 5600
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphjxsaxc-q.woff2",
+      "localPath": "assets/fonts/084-lato-s6u8w4bmutphjxsaxc-q.woff2",
+      "size": 24408
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi5wq_fqft1dw.woff2",
+      "localPath": "assets/fonts/085-lato-s6u_w4bmutphjxsi5wq_fqft1dw.woff2",
+      "size": 5616
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi5wq_gwft.woff2",
+      "localPath": "assets/fonts/086-lato-s6u_w4bmutphjxsi5wq_gwft.woff2",
+      "size": 24448
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi3wi_fqft1dw.woff2",
+      "localPath": "assets/fonts/087-lato-s6u_w4bmutphjxsi3wi_fqft1dw.woff2",
+      "size": 5560
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u_w4bmutphjxsi3wi_gwft.woff2",
+      "localPath": "assets/fonts/088-lato-s6u_w4bmutphjxsi3wi_gwft.woff2",
+      "size": 23736
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphh30aui-qjcy.woff2",
+      "localPath": "assets/fonts/089-lato-s6u8w4bmutphh30aui-qjcy.woff2",
+      "size": 5364
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u8w4bmutphh30axc-q.woff2",
+      "localPath": "assets/fonts/090-lato-s6u8w4bmutphh30axc-q.woff2",
+      "size": 21508
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh7usswapgr_p.woff2",
+      "localPath": "assets/fonts/091-lato-s6u9w4bmutphh7usswapgr_p.woff2",
+      "size": 5624
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh7usswipgq.woff2",
+      "localPath": "assets/fonts/092-lato-s6u9w4bmutphh7usswipgq.woff2",
+      "size": 23236
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6uyw4bmutphjxawxjeu.woff2",
+      "localPath": "assets/fonts/093-lato-s6uyw4bmutphjxawxjeu.woff2",
+      "size": 5472
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6uyw4bmutphjx4wxg.woff2",
+      "localPath": "assets/fonts/094-lato-s6uyw4bmutphjx4wxg.woff2",
+      "size": 23580
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh6uvswapgr_p.woff2",
+      "localPath": "assets/fonts/095-lato-s6u9w4bmutphh6uvswapgr_p.woff2",
+      "size": 5368
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh6uvswipgq.woff2",
+      "localPath": "assets/fonts/096-lato-s6u9w4bmutphh6uvswipgq.woff2",
+      "size": 23040
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh50xswapgr_p.woff2",
+      "localPath": "assets/fonts/097-lato-s6u9w4bmutphh50xswapgr_p.woff2",
+      "size": 5412
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/uploads/elementor/google-fonts/fonts/lato-s6u9w4bmutphh50xswipgq.woff2",
+      "localPath": "assets/fonts/098-lato-s6u9w4bmutphh50xswipgq.woff2",
+      "size": 22504
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot",
+      "localPath": "assets/fonts/099-fa-regular-400.eot",
+      "size": 34034
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot?",
+      "localPath": "assets/fonts/100-fa-regular-400.eot",
+      "size": 34034
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2",
+      "localPath": "assets/fonts/101-fa-regular-400.woff2",
+      "size": 13276
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg",
+      "localPath": "assets/images/102-fa-regular-400.svg",
+      "size": 144714
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot",
+      "localPath": "assets/fonts/103-fa-solid-900.eot",
+      "size": 203030
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot?",
+      "localPath": "assets/fonts/104-fa-solid-900.eot",
+      "size": 203030
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+      "localPath": "assets/fonts/105-fa-solid-900.woff2",
+      "size": 78196
+    },
+    {
+      "url": "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg",
+      "localPath": "assets/images/106-fa-solid-900.svg",
+      "size": 918991
+    }
+  ],
+  "missingAssets": [
+    "https://www.facebook.com/tr?id=1157601018703195&",
+    "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.47.0",
+    "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.47.0",
+    "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff",
+    "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf",
+    "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff",
+    "https://shapeesteticon.com.br/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf"
+  ],
+  "exportedAt": "2026-12-10T20:03:30.294Z"
+}
